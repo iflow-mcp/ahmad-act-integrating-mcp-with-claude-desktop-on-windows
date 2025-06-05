@@ -58,11 +58,11 @@ mcp-server/
 ## 🛠️ Workflow
 
 1. Install **Claude Desktop** on Windows  
-2. Install **Python**, **uv**, and **mcp**  
-3. Initialize a project using `uv init`  
-4. Add `main.py` to the project  
-5. Run `uv run mcp install main.py`  
-6. Start Claude Desktop in **Developer Mode**  
+2. Start Claude Desktop in **Developer Mode**  
+3. Install **Python**, **uv**, and **mcp**  
+4. Initialize a project using `uv init`  
+5. Add `main.py` to the project  
+6. Run `uv run mcp install main.py`  
 7. Verify and test integrated tools in Claude  
 
 ---
