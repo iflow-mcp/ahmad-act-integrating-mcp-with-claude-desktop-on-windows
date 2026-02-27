@@ -1,0 +1,2 @@
+[console_scripts]
+leave-manager = main:main
